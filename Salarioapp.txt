@@ -1,0 +1,15 @@
+La app permite ingresar el nombre completo de un trabajador y su salario mensual. Al presionar el boton Calcular, realiza automáticamente:
+
+El cálculo del INSS (7% del salario).
+
+El cálculo del IR (15% aplicado al salario menos INSS, de forma simplificada).
+
+La suma de ambas deducciones (Total deducciones).
+
+El salario neto que recibira el trabajador después de los descuentos.
+
+Además, incluye:
+
+Boton Nuevo: limpia todos los campos para hacer un nuevo cálculo.
+
+Boton Salir: cierra la aplicación.

@@ -1,0 +1,74 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/txtNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre completo"
+        android:inputType="textPersonName" />
+
+    <EditText
+        android:id="@+id/txtSalario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Salario mensual (C$)"
+        android:inputType="numberDecimal" />
+
+    <TextView
+        android:id="@+id/lblInss"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="INSS: " />
+
+    <TextView
+        android:id="@+id/lblIr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="IR: " />
+
+    <TextView
+        android:id="@+id/lblDeducciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total deducciones: " />
+
+    <TextView
+        android:id="@+id/lblNeto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Salario neto: "
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingTop="20dp">
+
+        <Button
+            android:id="@+id/btnCalcular"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calcular" />
+
+        <Button
+            android:id="@+id/btnNuevo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:text="Nuevo" />
+
+        <Button
+            android:id="@+id/btnSalir"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:text="Salir" />
+
+    </LinearLayout>
+</LinearLayout>
